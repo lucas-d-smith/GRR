@@ -1,0 +1,15 @@
+// M400i properties based on H3D spec sheet
+
+AngerCamera     M400
+M400.SensitiveVolume CZTBar
+
+M400.Positioning XYZ
+M400.PositionResolution 511 0.05
+
+M400.TriggerThreshold 50
+M400.NoiseThresholdEqualsTriggerThreshold true 
+
+M400.EnergyResolution Ideal
+
+//M400.EnergyResolution Gauss 511 511 3.1
+//M400.EnergyResolution Gauss 662 662 3.1
