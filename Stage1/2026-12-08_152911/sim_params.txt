@@ -1,0 +1,32 @@
+# =====================================================================
+# Parameter file for make_sim_files.py
+# Format:  Key  value      (or  Key = value).  '#' starts a comment.
+# All lengths in cm.  The M400 detector front face is at x = 0, so
+# anything upstream (source, slits) gets a NEGATIVE position.
+# =====================================================================
+
+# ---- Positions along the beam axis (x, cm) --------------------------
+SourcePos       -50      # Na22 source (virtual volume + beam origin)
+Slit1Pos        -3       # center of slit 1 (upstream slit)
+Slit2Pos        -1       # center of slit 2 (rotated 90 deg about x)
+
+# ---- Tungsten slit dimensions (HALF-lengths, cm) --------------------
+WSlit_width     0.025     # half-width of the open gap
+WBar_x          0.5        # half-thickness of each W bar (along beam)
+WBar_y          4        # half-height of each W bar
+WBar_z          4        # half-depth of each W bar / slit plane
+
+# ---- Geometry file settings -----------------------------------------
+SphereRadius    65       # SurroundingSphere radius, centered on SourcePos
+GeometryName    Stage1_collimator
+MaterialsFile   /Users/lsmith140/GRR/materials/Materials.geo
+M400File        /Users/lsmith140/GRR/Geometry/M400.geo               # relative paths are resolved from this file's folder
+M400DetFile     /Users/lsmith140/GRR/Geometry/M400Properties.det
+
+# ---- Source file settings -------------------------------------------
+BeamModes       point cone   # any of: point  cone   (one source file each)
+ConeHalfAngle   5            # degrees, used by 'cone'
+TotalFlux       1000000      # decays-per-second scale factor (relative only)
+BetaPlusFrac    0.903        # fraction of decays via beta+ (rest is EC)
+NTriggers       20000
+SimTag          thinslit     # appended to the simulation output file name

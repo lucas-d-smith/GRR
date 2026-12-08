@@ -17,7 +17,8 @@ Constant BarLength 0.5
 Constant SepDist .5
 
 Volume M400Enclosure
-M400Enclosure.Material Alu6061
+//M400Enclosure.Material Alu6061
+M400Enclosure.Material Vacuum
 M400Enclosure.Visibility 1
 M400Enclosure.Shape BRIK BoxLength BoxWidth BoxWidth
 M400Enclosure.Color 7
