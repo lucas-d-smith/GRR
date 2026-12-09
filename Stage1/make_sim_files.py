@@ -4,7 +4,7 @@ make_sim_files.py -- build the Cosima geometry file and Na-22 source file(s)
 for the Stage-1 tungsten slit collimator from a single parameter file.
 
 Usage:
-    python3 make_sim_files.py sim_params.txt [-o RUN_NAME]
+    python3 make_sim_files.py params.txt [-o RUN_NAME]
 
     -o / --outdir RUN_NAME   name of the folder to write the files into. It is
                              created in the same directory as this script
@@ -200,7 +200,7 @@ def read_params(path):
 
 def main():
     ap = argparse.ArgumentParser(description="Generate Cosima geometry and Na22 source files.")
-    ap.add_argument("params", help="parameter file, e.g. sim_params.txt")
+    ap.add_argument("params", help="parameter file, e.g. params.txt")
     ap.add_argument("-o", "--outdir", default=None,
                     help="folder name for this run (default: current date and time)")
     args = ap.parse_args()

@@ -9,7 +9,7 @@ StoreSimulationInfo                all
 
 Run Na22
 Na22.FileName                      Na22Decay_cone_thinslit
-Na22.NTriggers                     20000
+Na22.NTriggers                     100000
 
 # Independent photons: 1274.5 keV in every decay, two 511 keV per beta+ decay.
 Na22.Source Gamma1274
