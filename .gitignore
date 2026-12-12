@@ -1,3 +1,5 @@
 cross-sections/
 /Geometry/
 /sims/
+pyproject.toml
+uv.lock
